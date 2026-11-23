@@ -26,6 +26,19 @@
     "citations": 0
   },
   {
+    "title": "AI-Driven Discovery Systems and their Impact on E-Book Usage Patterns in an Academic Library",
+    "type": "article",
+    "year": 2026,
+    "date": "November 2026",
+    "venue": "DESIDOC Journal of Library & Information Technology",
+    "authors": "Virendra Kumar, Vikrnat Dubey, Tapas Kumar Das, Jitendra Kumar, Shilpi Verma",
+    "abstract": "AI-driven discovery systems are increasingly embedded in academic library search interfaces, yet user-level evidence from Indian university libraries remains scarce. This study examined how AI-driven discovery affects e-book awareness, usage patterns and user perceptions at the Gautam Buddha Central Library, Babasaheb Bhimrao Ambedkar University, Lucknow. A mixed-method design combined a…",
+    "doi": "10.14429/djlit.22302",
+    "url": "https://doi.org/10.14429/djlit.22302",
+    "openAccess": true,
+    "citations": 0
+  },
+  {
     "title": "A Data-Driven Exploration of Emerging Library Trends Using Topic Modeling",
     "type": "article",
     "year": 2026,
@@ -88,7 +101,7 @@
     "doi": "10.21124/tsp.2026.124.137",
     "url": "https://www.researchgate.net/publication/412326701_Information_Literacy_and_Acceptance_of_Generative_AI_among_University_Students_and_Research_Scholars_in_India_An_Extended_TAM_Study",
     "openAccess": true,
-    "citations": 0
+    "citations": 1
   },
   {
     "title": "Integrating Latest Technology in Academic Libraries: A Systematic Review Using the PRISMA Method",
@@ -179,7 +192,7 @@
     "doi": "10.2139/ssrn.7308039",
     "url": "https://www.researchgate.net/publication/390406937_Evaluating_The_Digital_Performance_and_Accessibility_of_IIT_Library_Websites_Using_Google_Lighthouse",
     "openAccess": true,
-    "citations": 6
+    "citations": 8
   },
   {
     "title": "Evaluating the Digital Performance and Accessibility of IIT Library Websites (preprint)",
